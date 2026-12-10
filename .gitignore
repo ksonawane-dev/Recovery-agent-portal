@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Recovery database and SQLite temporary files
+/database/*.db
+/database/*.db-*
+
+# Local datasets and processed borrower records
+/data/raw/
+/data/processed/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
